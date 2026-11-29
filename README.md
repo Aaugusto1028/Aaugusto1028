@@ -6,7 +6,7 @@ Estudiante de Ingeniería en Sistemas de Información en la **UTN FRC** (Córdob
 - **Backend:** Java (Spring Boot, Spring Cloud), Python, Node.js
 - **Frontend:** React, Vite
 - **Bases de datos:** SQL (modelado y consultas)
-- **Infraestructura y redes:** Linux (Debian, Fedora), Docker, Git, Nginx, RabbitMQ, Keycloak, VirtualBox
+- **Infraestructura y redes:** Linux (Debian, Fedora), Docker, Git, Nginx, RabbitMQ, Keycloak
 
 #### Proyectos destacados
 - **[SVLogger](https://github.com/Aaugusto1028/ServerLogger):** Sistema distribuido de monitoreo de servidores y alertas en Discord hecho con Spring Boot 3, Spring Cloud, RabbitMQ, Docker y React.
