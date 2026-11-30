@@ -7,7 +7,7 @@ Estudiante de Ingeniería en Sistemas de Información en la **UTN FRC** (Córdob
 * **Backend:** Java (Spring Boot, Spring Cloud), Python, Node.js
 * **Frontend:** React, Vite
 * **Bases de datos:** SQL (modelado y consultas)
-* **Infraestructura y redes:** Linux (Debian, Fedora, Ubuntu Server), Docker, VirtualBox, Git, Nginx, RabbitMQ, Keycloak, Cisco IOS (VLANs, RIP)
+* **Infraestructura y redes:** Linux (Debian, Fedora, Ubuntu Server), Docker,Git, RabbitMQ, Keycloak, Cisco IOS (VLANs, RIP)
 
 #### Proyectos destacados
 
